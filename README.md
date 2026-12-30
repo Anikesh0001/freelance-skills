@@ -8,6 +8,10 @@ Works with Claude Code, Codex, Cursor and any agent that reads [Agent Skills](ht
 ![14 skills](https://img.shields.io/badge/skills-14-e85d3a)
 ![No API keys](https://img.shields.io/badge/API%20keys-none-2e8b57)
 
+<img src="docs/demo.gif" alt="The pack's scripts finding Austin businesses with no website, auditing a site and showing today's follow-ups" width="860">
+
+What a session with your agent looks like (illustrative example):
+
 ```
 You:    find dentists and salons in Mysuru without a website
 Agent:  26 independent businesses with no website listed. Top 10 by reachability:
