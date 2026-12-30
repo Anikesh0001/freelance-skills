@@ -1,0 +1,11 @@
+# lead and client data never belongs in this repo
+leads/
+clients/
+*.csv
+!skills/**/examples/*.csv
+.agents/freelancer-profile.md
+.claude/freelancer-profile.md
+freelancer-profile.md
+__pycache__/
+.DS_Store
+.env*

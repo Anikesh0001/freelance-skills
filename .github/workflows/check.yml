@@ -1,0 +1,19 @@
+name: check
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 scripts/check.py
+      - run: |
+          python3 skills/find-local-leads/scripts/osm_leads.py --list-trades > /dev/null
+          python3 skills/track-leads/scripts/pipeline.py --file /tmp/t.csv init
+          python3 skills/track-leads/scripts/pipeline.py --file /tmp/t.csv add "Test Co" --trade dentist
+          python3 skills/track-leads/scripts/pipeline.py --file /tmp/t.csv today

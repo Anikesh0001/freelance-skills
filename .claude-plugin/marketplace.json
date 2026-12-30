@@ -1,0 +1,12 @@
+{
+  "name": "freelance-skills",
+  "owner": { "name": "Anikesh Kumar", "url": "https://github.com/Anikesh0001" },
+  "metadata": {
+    "description": "Skills that help web freelancers find local-business clients, audit their sites, write honest personal pitches, follow up, close and deliver",
+    "version": "1.0.0",
+    "repository": "https://github.com/Anikesh0001/freelance-skills"
+  },
+  "plugins": [
+    { "name": "freelance-skills", "description": "14 skills: freelancer profile, find local leads (free OpenStreetMap script), audit prospect sites, first messages, follow-ups, objections, discovery calls, proposals, pricing, lead tracking, client intake, website delivery and QA, testimonials and referrals, outreach compliance", "source": "./" }
+  ]
+}

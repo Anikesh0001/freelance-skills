@@ -1,0 +1,10 @@
+{
+  "name": "freelance-skills",
+  "description": "Skills that help web freelancers find local-business clients, audit their sites, write honest personal pitches, follow up, close and deliver",
+  "version": "1.0.0",
+  "author": { "name": "Anikesh Kumar" },
+  "homepage": "https://github.com/Anikesh0001/freelance-skills",
+  "repository": "https://github.com/Anikesh0001/freelance-skills",
+  "license": "MIT",
+  "skills": "./skills/"
+}
